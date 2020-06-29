@@ -1,16 +1,18 @@
 ## 프로젝트 명
-shelter
+Shelter
 
 ## 팀 이름
 D2C2(개둘냥이둘)
 
 ## 포지션 분배
-front: 박정혁, 이상아, 변민우
-back: 변민우, 이상아, 함석호
+Front-end: **박정혁**, 이상아, 변민우
+
+Back-end: **변민우**, 이상아, 함석호
 
 ## Team Rules
 ### 개발
 * commit rules
+  1. [client] / [server] / [database] 머릿말 삽입
   1. feature / delete / done / refactoring
   1. 커밋 내용은 한글로 작성
 * PR rules
@@ -32,8 +34,8 @@ Sign out
 Sign up
 Approve staff
 ```
-1. 지도 api 혼자서 사용해보기
-1. 커밋 룰 찾아보기
-1. (샤워하면서) 데이터베이스 테이블 생각해보기
+2. 지도 api 혼자서 사용해보기
+3. 커밋 룰 찾아보기
+4. (샤워하면서) 데이터베이스 테이블 생각해보기
 
 
