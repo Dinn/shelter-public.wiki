@@ -15,6 +15,6 @@ Approve staff
 4. (샤워하면서) 데이터베이스 테이블 생각해보기
 
 ## 06/30 Day 2
-각자 맡은 task 카드 작성하기
-socket.io - 석호, 민우
-map api - 상아, 정혁 
+* 각자 맡은 task 카드 작성하기
+    * `socket.io` - 석호, 민우
+    * `map api` - 상아, 정혁 
