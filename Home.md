@@ -88,23 +88,34 @@ D2C2(개둘냥이둘)
 ### Sprint 2 - map
 #### client
 * client 개발 환경 / 프레임 구축 - 정혁
-* map - 상아
-* filter - 정혁
+* `map` - 상아
+* `filter` - 정혁
 
 #### server
 * server 개발 환경 / 프레임 구축 - 민우 / 석호
-* get map - 민우
-* get shelter - 석호
-* get shelter imformation - 석호
+* `get map` - 민우
+* `get shelter` - 석호
+* `get shelter imformation` - 석호
 
 #### database
-* 기본 테이블 작성 - 민우
+* 초기 데이터베이스 설정(RDS) - 민우
+* `shelter`, `staff`, `teens` 테이블 생성 - 민우
 
 
 ### Sprint 3 - authorization / chat
 #### client
+* `chat` - 민우
+* `authorization` - 정혁
+
 #### server
+* `post chats` - 상아
+* `get most recent chat` - 상아
+* `get 'number' of most recent chats` - 상아
+* `post signup` - 석호
+* `post signin` - 석호
+
 #### database
+* `chatRooms`, `messages` 테이블 생성 - 석호
 
 ## Team Rules
 ### 개발
