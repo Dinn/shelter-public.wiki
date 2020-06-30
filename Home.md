@@ -68,6 +68,7 @@ admin(센터장) 계정 추가
 (석호님 여기에 올려주세요)
 
 ## 스키마 작성
+![shelter-db-diagram](https://user-images.githubusercontent.com/35102081/86101131-c77f0b80-baf4-11ea-841e-24de983511e2.png)
 
 ## Team Rules
 ### 개발
