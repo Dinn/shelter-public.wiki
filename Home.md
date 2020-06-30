@@ -106,7 +106,26 @@ admin(센터장) 계정 추가
 [https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/)
 
 ## 포지션 내 기능별 분배
-### client
+### Sprint 2 - map
+#### client
+* client 개발 환경 / 프레임 구축 - 정혁
+* map - 상아
+* filter - 정혁
+
+#### server
+* server 개발 환경 / 프레임 구축 - 민우 / 석호
+* get map - 민우
+* get shelter - 석호
+* get shelter imformation - 석호
+
+#### database
+* 기본 테이블 작성 - 민우
+
+
+### Sprint 3 - authorization, chat
+#### client
+#### server
+#### database
 
 ## Team Rules
 ### 개발
