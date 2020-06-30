@@ -9,3 +9,7 @@
 * [서버 API](https://github.com/codestates/shelter/wiki#서버-api)
 * [포지션 내 기능별 분배](https://github.com/codestates/shelter/wiki#포지션-내-기능별-분배)
 * [Team Rules](https://github.com/codestates/shelter/wiki#team-rules)
+
+### [Daily Assignment]()
+
+### [References](https://github.com/codestates/shelter/wiki/References)
