@@ -102,6 +102,12 @@ admin(센터장) 계정 추가
 ## 스키마 작성
 ![shelter-db-diagram](https://user-images.githubusercontent.com/35102081/86101131-c77f0b80-baf4-11ea-841e-24de983511e2.png)
 
+## 서버 API 문서
+[https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/)
+
+## 포지션 내 기능별 분배
+### client
+
 ## Team Rules
 ### 개발
 * commit rules
