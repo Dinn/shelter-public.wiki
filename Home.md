@@ -62,7 +62,39 @@ admin(센터장) 계정 추가
 
 
 ## UI
-(상아님 여기에 올려주세요)
+### Web
+<img src="https://github.com/codestates/shelter/blob/dev/wiki-resource/ui-web.png" width="70%">
+
+### Mobile
+<img src="https://github.com/codestates/shelter/blob/dev/wiki-resource/ui-mobile.png" width="70%">
+
+### Description
+* Filter
+```
+- FilterComponent
+   - FilterConditionComponent
+   - FilterListComponent
+      - FilterKeywordComponent
+      - FilterItemComponent
+   - FilterItemDetailComponent
+```
+
+* Map
+```
+- MapComponent
+   - ShelterComponent
+      - ShelterDetailComponent
+```
+
+* Chat
+```
+- ChatComponent
+   - ChatLoginComponent
+   - ChatRoomListComponent
+      - ChatRoomItemComponent
+   - ChatRoomComponent
+```
+
 
 ## 기능 플로우
 ![work-flow](https://user-images.githubusercontent.com/57708971/86101360-1f1d7700-baf5-11ea-93a9-71439562613d.png)
