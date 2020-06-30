@@ -1,11 +1,11 @@
-### Home
+### [Home](https://github.com/codestates/shelter/wiki)
 * [프로젝트명](#프로젝트명)
-* 팀명
-* 포지션분배
-* Requirements
-* UI
-* 기능 플로우
-* Schema
-* 서버 API
-* 포지션 내 기능별 분배
-* Team Rules
+* [팀명](#팀명)
+* [포지션분배](#포지션분배)
+* [Requirements](#requirements)
+* [UI](#ui)
+* [기능 플로우](#기능-플로우)
+* [Schema](#schema)
+* [서버 API](#서버-api)
+* [포지션 내 기능별 분배](#포지션-내-기능별-분배)
+* [Team Rules](#team-rules)
