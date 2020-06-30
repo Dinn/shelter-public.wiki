@@ -65,7 +65,7 @@ admin(센터장) 계정 추가
 (상아님 여기에 올려주세요)
 
 ## 기능 플로우
-(석호님 여기에 올려주세요)
+![work-flow](https://user-images.githubusercontent.com/57708971/86101360-1f1d7700-baf5-11ea-93a9-71439562613d.png)
 
 ## 스키마 작성
 ![shelter-db-diagram](https://user-images.githubusercontent.com/35102081/86101131-c77f0b80-baf4-11ea-841e-24de983511e2.png)
