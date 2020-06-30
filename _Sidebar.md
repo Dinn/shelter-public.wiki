@@ -10,6 +10,6 @@
 * [포지션 내 기능별 분배](https://github.com/codestates/shelter/wiki#포지션-내-기능별-분배)
 * [Team Rules](https://github.com/codestates/shelter/wiki#team-rules)
 
-### [Daily Assignment]()
+### [Daily Assignment](https://github.com/codestates/shelter/wiki/Daily-Assignment)
 
 ### [References](https://github.com/codestates/shelter/wiki/References)
