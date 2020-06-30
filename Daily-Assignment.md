@@ -17,4 +17,5 @@ Approve staff
 ## 06/30 Day 2
 * 각자 맡은 task 카드 작성하기
     * `socket.io` - 석호, 민우
-    * `map api` - 상아, 정혁 
+    * `map api` - 상아
+    * `O-auth` - 정혁
