@@ -120,10 +120,10 @@ D2C2(개둘냥이둘)
 ## Team Rules
 ### 개발
 * commit rules
-  * [client] / [server] / [database] 머릿말 삽입
+  * `[client]` / `[server]` / `[database]` 머릿말 삽입
   * [Git Commit Message Rule](https://hyeran-story.tistory.com/99)을 따라서 작성한다.
 * PR rules
-  * feature / number / 이슈 이름
+  * `feature / number / 이슈 이름`
 * Node version
   * 12.16.3 
 
