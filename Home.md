@@ -130,11 +130,12 @@ admin(센터장) 계정 추가
 ## Team Rules
 ### 개발
 * commit rules
-  1. [client] / [server] / [database] 머릿말 삽입
-  1. feature / delete / done / refactoring
-  1. 커밋 내용은 한글로 작성
+  * [client] / [server] / [database] 머릿말 삽입
+  * [Git Commit Message Rule](https://hyeran-story.tistory.com/99)을 따라서 작성한다.
 * PR rules
-  1. feature / number / 이슈 이름
+  * feature / number / 이슈 이름
+* Node version
+  * 12.16.3 
 
 ### 시간약속
 * 일과 시간(10시~18시) 사이에 30분 이상 자리를 비울 일이 있다면 팀원들이게 미리 알려주기
