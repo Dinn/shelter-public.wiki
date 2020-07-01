@@ -10,4 +10,5 @@
 
 ## 참고 자료
 [Git Commit Message Rule](https://hyeran-story.tistory.com/99)
+
 [BEM — Block Element Modifier](http://getbem.com/naming/)
