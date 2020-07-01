@@ -1,6 +1,7 @@
 ### [Home](https://github.com/codestates/shelter/wiki)
 * [프로젝트명](https://github.com/codestates/shelter/wiki#프로젝트명)
 * [팀명](https://github.com/codestates/shelter/wiki#팀명)
+* [팀원](https://github.com/codestates/shelter/wiki#팀원)
 * [포지션분배](https://github.com/codestates/shelter/wiki#포지션분배)
 * [Requirements](https://github.com/codestates/shelter/wiki#requirements)
 * [UI](https://github.com/codestates/shelter/wiki#ui)
