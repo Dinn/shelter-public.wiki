@@ -11,6 +11,10 @@
 * [Team Rules](https://github.com/codestates/shelter/wiki#team-rules)
 
 ### Members
+* [박정혁](https://github.com/codestates/shelter/wiki/박정혁)
+* [변민우](https://github.com/codestates/shelter/wiki/변민우)
+* [이상아](https://github.com/codestates/shelter/wiki/이상아)
+* [황석호](https://github.com/codestates/shelter/wiki/황석호)
 
 ### [Daily Assignment](https://github.com/codestates/shelter/wiki/Daily-Assignment)
 
