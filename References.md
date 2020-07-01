@@ -4,7 +4,7 @@
 ## 첨부 자료
 [UI](https://snaag818671.invisionapp.com/freehand/Shelter-vA3fNsNLH)
 
-[Server API](https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/)
+[Server API](https://app.gitbook.com/@shelter-shelter/s/shelt/v/shelter/)
 
 [DB Diagram](https://dbdiagram.io/d/5efaef610425da461f040bdd)
 
