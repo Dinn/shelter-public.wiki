@@ -137,6 +137,7 @@ D2C2(개둘냥이둘)
   * `feature / number / 이슈 이름`
 * Coding style
   * vscode extension [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) 를 따른다.
+  * css naming rule은 [BEM — Block Element Modifier](http://getbem.com/naming/) 을 따른다.
 * Node version
   * 12.16.3 
 
