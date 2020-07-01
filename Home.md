@@ -6,7 +6,7 @@ Shelter
 D2C2(개둘냥이둘)
 
 
-### 팀원
+## 팀원
 * [박정혁](https://github.com/codestates/shelter/wiki/박정혁)
 * [변민우](https://github.com/codestates/shelter/wiki/변민우)
 * [이상아](https://github.com/codestates/shelter/wiki/이상아)
