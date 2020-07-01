@@ -82,7 +82,7 @@ D2C2(개둘냥이둘)
 ![shelter-db-diagram](https://user-images.githubusercontent.com/35102081/86101131-c77f0b80-baf4-11ea-841e-24de983511e2.png)
 
 ## 서버 API
-[https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/)
+[https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@shelter-shelter/s/shelt/v/shelter/)
 
 ## 포지션 내 기능별 분배
 ### Sprint 2 - map
