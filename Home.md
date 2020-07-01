@@ -26,18 +26,22 @@ D2C2(개둘냥이둘)
     * 이메일, 이름, 비밀번호, 연락처, 근무 중인 쉼터를 입력하고 회원가입한다.
 5. **Sign in**
     * 이메일과 비밀번호를 입력해서 로그인한다.
+    * 세션 로그인 방식을 사용한다.
 6. **Sign out**
     * 로그아웃한다.
 7. **Chat**
     * 채팅하고 싶은 쉼터를 지정한다.
     * 청소년과 지정된 쉼터 직원은 채팅으로 메세지를 주고 받는다.
-    * 이전에 채팅한 기록이 없다면 이름, 나이, 성별, 연락처를 입력한다.
+    * 채팅을 시작하기 위해선 이름, 나이, 성별, 연락처를 입력한다.
+    * 채팅 메세지는 데이터베이스에 저장되지만 채팅장은 이전 채팅 기록을 불러오지 않는다.
 
 ### Advance
 1. 지정한 쉼터를 즐겨찾기로 관리한다.
-1. 관리자권한을 만들고 관라자(쉼터장)는 직원(staff)을 승인한다.
+1. 관리자권한을 만들고 관리자(쉼터장)는 직원(staff)을 승인한다.
 1. 관리자페이지를 추가한다.
 1. 서버가 쉼터 정보를 주기적으로 받아서 데이터베이스에 저장한다.
+1. 외부 라이브러리나 모듈을 이용한 인증 방식 <sub>OAuth, firebase, google suite, ... </sub>을 정하고 적용한다.
+
 
 
 ## UI
@@ -124,6 +128,8 @@ D2C2(개둘냥이둘)
   * [Git Commit Message Rule](https://hyeran-story.tistory.com/99)을 따라서 작성한다.
 * PR rules
   * `feature / number / 이슈 이름`
+* Coding style
+  * vscode extension [Prettier - Code formatter](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) 를 따른다.
 * Node version
   * 12.16.3 
 
