@@ -10,7 +10,7 @@ D2C2(개둘냥이둘)
 * [박정혁](https://github.com/codestates/shelter/wiki/박정혁)
 * [변민우](https://github.com/codestates/shelter/wiki/변민우)
 * [이상아](https://github.com/codestates/shelter/wiki/이상아)
-* [황석호](https://github.com/codestates/shelter/wiki/황석호)
+* [함석호](https://github.com/codestates/shelter/wiki/황석호)
 
 
 ## 포지션 분배
