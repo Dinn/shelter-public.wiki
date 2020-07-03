@@ -30,7 +30,7 @@ D2C2(개둘냥이둘)
 3. **Show details for a shelter**
     * 쉼터의 이름, 연락처, 주소, 성별, 기간별 유형 정보를 보여준다.
 4. **Sign up**
-    * 이메일, 이름, 비밀번호, 연락처, 근무 중인 쉼터를 입력하고 회원가입한다.
+    * 직원은 이메일, 이름, 비밀번호, 생년월일, 연락처, 근무 중인 쉼터를 입력하고 회원가입한다.
 5. **Sign in**
     * 이메일과 비밀번호를 입력해서 로그인한다.
     * 세션 로그인 방식을 사용한다.
@@ -94,6 +94,8 @@ D2C2(개둘냥이둘)
 
 ## 서버 API
 [https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@shelter-shelter/s/shelt/v/shelter/)
+
+> 청소년은 회원가입 없이도 서비스를 이용할 수 있지만 채팅기능을 사용하기 위해 입력하는 신상정보는 Sign up 라우터에서 담당한다.
 
 ## 포지션 내 기능별 분배
 ### Sprint 2 - map
