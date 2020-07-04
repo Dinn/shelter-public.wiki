@@ -90,7 +90,7 @@ D2C2(개둘냥이둘)
 ![work-flow](https://user-images.githubusercontent.com/57708971/86101360-1f1d7700-baf5-11ea-93a9-71439562613d.png)
 
 ## Schema
-![shelter-db-diagram](https://user-images.githubusercontent.com/35102081/86101131-c77f0b80-baf4-11ea-841e-24de983511e2.png)
+![shelter-db-diagram](https://dbdiagram.io/d/5f007b440425da461f043de7)
 
 ## 서버 API
 [https://app.gitbook.com/@bmwismw/s/shelt/v/shelter/](https://app.gitbook.com/@shelter-shelter/s/shelt/v/shelter/)
