@@ -12,3 +12,7 @@
 [Git Commit Message Rule](https://hyeran-story.tistory.com/99)
 
 [BEM — Block Element Modifier](http://getbem.com/naming/)
+
+[JSON Web Token intro](https://jwt.io/introduction/)
+
+[JSON Web Token](https://www.npmjs.com/package/jsonwebtoken)
