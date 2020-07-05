@@ -15,4 +15,4 @@
 
 [JSON Web Token intro](https://jwt.io/introduction/)
 
-[JSON Web Token](https://www.npmjs.com/package/jsonwebtoken)
+[JSON Web Token package](https://www.npmjs.com/package/jsonwebtoken)
