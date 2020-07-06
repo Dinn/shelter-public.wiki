@@ -121,14 +121,14 @@ D2C2(개둘냥이둘)
 * `authorization` - 정혁
 
 #### server
-* `post chats` - 상아
-* `get most recent chat` - 상아
-* `get 'number' of most recent chats` - 상아
-* `post signup` - 석호
-* `post signin` - 석호
+* `post chats` - 석호
+* `get most recent chat` - 석호
+* `get 'number' of most recent chats` - 석호
+* `post signup` - 상아
+* `post signin` - 상아
 
 #### database
-* `chatRooms`, `messages` 테이블 생성 - 석호
+* `chatRooms`, `messages` 테이블 생성 - 상아
 
 ## Team Rules
 ### 개발
