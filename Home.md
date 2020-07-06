@@ -15,10 +15,10 @@ D2C2(개둘냥이둘)
 
 ## 포지션 분배
 ### Front-end
-**박정혁**, 이상아, 변민우
+**박정혁**, 이상아
 
 ### Back-end
-**변민우**, 이상아, 함석호
+**변민우**, 함석호
 
 
 ## Requirements
@@ -117,18 +117,18 @@ D2C2(개둘냥이둘)
 
 ### Sprint 3 - authorization / chat
 #### client
-* `chat` - 민우
+* `chat` - 상아
 * `authorization` - 정혁
 
 #### server
 * `post chats` - 석호
 * `get most recent chat` - 석호
 * `get 'number' of most recent chats` - 석호
-* `post signup` - 상아
-* `post signin` - 상아
+* `post signup` - 민우
+* `post signin` - 민우
 
 #### database
-* `chatRooms`, `messages` 테이블 생성 - 상아
+* `chatRooms`, `messages` 테이블 생성 - 민우
 
 ## Team Rules
 ### 개발
