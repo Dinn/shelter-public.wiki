@@ -11,12 +11,4 @@
 * [포지션 내 기능별 분배](https://github.com/codestates/shelter/wiki#포지션-내-기능별-분배)
 * [Team Rules](https://github.com/codestates/shelter/wiki#team-rules)
 
-### Members
-* [박정혁](https://github.com/codestates/shelter/wiki/박정혁)
-* [변민우](https://github.com/codestates/shelter/wiki/변민우)
-* [이상아](https://github.com/codestates/shelter/wiki/이상아)
-* [함석호](https://github.com/codestates/shelter/wiki/함석호)
-
-### [Daily Assignment](https://github.com/codestates/shelter/wiki/Daily-Assignment)
-
 ### [References](https://github.com/codestates/shelter/wiki/References)
